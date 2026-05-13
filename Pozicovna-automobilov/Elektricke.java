@@ -1,0 +1,6 @@
+
+
+interface Elektricke
+{
+    void nabiBaterku();
+}

@@ -1,0 +1,19 @@
+#BlueJ class context
+comment0.target=Automobil
+comment0.text=\r\n\ Trieda\ {@code\ Automobil}\ reprezentuje\ osobn\u00E9\ motorov\u00E9\ vozidlo\ v\ po\u017Ei\u010Dovni.\r\n\ <p>\r\n\ Dedi\ zo\ v\u0161eobecnej\ triedy\ {@link\ Vehicle}\ a\ roz\u0161iruje\ ju\ o\ \u0161pecifick\u00E9\ vlastnosti\r\n\ ako\ je\ v\u00FDkon\ motora\ a\ typ\ prevodovky.\r\n\ </p>\r\n\r\n\ <p>\r\n\ T\u00E1to\ trieda\ m\u00F4\u017Ee\ sl\u00FA\u017Ei\u0165\ ako\ rodi\u010Dovsk\u00E1\ trieda\ pre\ konkr\u00E9tne\ typy\ automobilov,\r\n\ napr\u00EDklad\ {@code\ SpalovacieAuto}\ alebo\ {@code\ Elektromobil}.\r\n\ </p>\r\n\r\n\ <p>\r\n\ Trieda\ implementuje\ rozhranie\ {@link\ Serializable},\ tak\u017Ee\ objekty\ je\ mo\u017En\u00E9\r\n\ uklada\u0165\ do\ s\u00FAboru\ a\ nesk\u00F4r\ obnovi\u0165.\r\n\ </p>\r\n
+comment1.params=id\ znacka\ model\ rokVyroby\ pocetSedadiel\ cena\ dostupnost\ vykonMotora\ typPrevodovky
+comment1.target=Automobil(int,\ java.lang.String,\ java.lang.String,\ int,\ int,\ int,\ boolean,\ int,\ TypPrevodovky)
+comment1.text=\r\n\ Kon\u0161truktor\ triedy\ {@code\ Automobil}.\r\n\ Inicializuje\ v\u0161etky\ vlastnosti\ zdeden\u00E9\ z\ triedy\ {@link\ Vehicle}\r\n\ a\ z\u00E1rove\u0148\ aj\ vlastnosti\ \u0161pecifick\u00E9\ pre\ automobil.\r\n\r\n\ @param\ id\ jedine\u010Dn\u00E9\ ID\ vozidla\r\n\ @param\ znacka\ zna\u010Dka\ vozidla\r\n\ @param\ model\ model\ vozidla\r\n\ @param\ rokVyroby\ rok\ v\u00FDroby\r\n\ @param\ pocetSedadiel\ po\u010Det\ sedadiel\r\n\ @param\ cena\ cena\ pren\u00E1jmu\ za\ de\u0148\r\n\ @param\ dostupnost\ dostupnos\u0165\ vozidla\r\n\ @param\ vykonMotora\ v\u00FDkon\ motora\ v\ kW\r\n\ @param\ typPrevodovky\ typ\ prevodovky\r\n
+comment2.params=
+comment2.target=int\ getVykonMotora()
+comment2.text=\r\n\ Vr\u00E1ti\ v\u00FDkon\ motora\ automobilu.\r\n\r\n\ @return\ v\u00FDkon\ motora\ v\ kW\r\n
+comment3.params=vykonMotora
+comment3.target=void\ setVykonMotora(int)
+comment3.text=\r\n\ Nastav\u00ED\ v\u00FDkon\ motora\ automobilu.\r\n\r\n\ @param\ vykonMotora\ nov\u00FD\ v\u00FDkon\ motora\ v\ kW\r\n
+comment4.params=
+comment4.target=TypPrevodovky\ getTypPrevodovky()
+comment4.text=\r\n\ Vr\u00E1ti\ typ\ prevodovky\ automobilu.\r\n\r\n\ @return\ typ\ prevodovky\r\n
+comment5.params=typPrevodovky
+comment5.target=void\ setTypPrevodovky(TypPrevodovky)
+comment5.text=\r\n\ Nastav\u00ED\ typ\ prevodovky\ automobilu.\r\n\r\n\ @param\ typPrevodovky\ nov\u00FD\ typ\ prevodovky\r\n
+numComments=6

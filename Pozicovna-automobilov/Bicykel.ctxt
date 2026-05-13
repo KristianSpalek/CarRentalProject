@@ -1,0 +1,13 @@
+#BlueJ class context
+comment0.target=Bicykel
+comment0.text=\r\n\ Abstraktn\u00E1\ trieda\ {@code\ Bicykel}\ reprezentuje\ bicykel\ v\ po\u017Ei\u010Dovni.\r\n\ \r\n\ Je\ potomkom\ triedy\ {@link\ Vehicle}\ a\ implementuje\ rozhranie\ {@link\ Serializable}.\r\n
+comment1.params=id\ znacka\ model\ rokVyroby\ cena\ dostupnost\ typBicykla
+comment1.target=Bicykel(int,\ java.lang.String,\ java.lang.String,\ int,\ int,\ boolean,\ TypBicykla)
+comment1.text=\r\n\ Kon\u0161truktor\ triedy\ Bicykel.\r\n\r\n\ @param\ id\ ID\ bicykla\r\n\ @param\ znacka\ zna\u010Dka\ bicykla\r\n\ @param\ model\ model\ bicykla\r\n\ @param\ rokVyroby\ rok\ v\u00FDroby\r\n\ @param\ cena\ cena\ za\ pren\u00E1jom\r\n\ @param\ dostupnost\ dostupnos\u0165\ bicykla\r\n\ @param\ typBicykla\ typ\ bicykla\r\n
+comment2.params=
+comment2.target=TypBicykla\ getTypBicykla()
+comment2.text=\r\n\ Vr\u00E1ti\ typ\ bicykla.\r\n\r\n\ @return\ typ\ bicykla\r\n
+comment3.params=typBicykla
+comment3.target=void\ setTypBicykla(TypBicykla)
+comment3.text=\r\n\ Nastav\u00ED\ typ\ bicykla.\r\n\r\n\ @param\ typBicykla\ nov\u00FD\ typ\ bicykla\r\n
+numComments=4

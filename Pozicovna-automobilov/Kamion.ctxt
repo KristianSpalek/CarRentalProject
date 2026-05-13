@@ -1,0 +1,34 @@
+#BlueJ class context
+comment0.target=Kamion
+comment0.text=\r\n\ Trieda\ {@code\ Kamion}\ reprezentuje\ n\u00E1kladn\u00E9\ vozidlo\ s\ pr\u00EDvesom.\r\n\ \r\n\ Dedi\u010Dstvo\:\ {@link\ Vehicle}.\r\n\ Implementuje\ rozhranie\ {@link\ Spalovacie}\ a\ {@link\ Serializable}\ pre\ ukladanie.\r\n
+comment1.params=id\ znacka\ model\ rokVyroby\ pocetSedadiel\ cena\ dostupnost\ typPrivesu\ objemNadrze\ mnozstvoPaliva
+comment1.target=Kamion(int,\ java.lang.String,\ java.lang.String,\ int,\ int,\ int,\ boolean,\ TypPrivesu,\ int,\ int)
+comment1.text=\r\n\ Kon\u0161truktor\ pre\ vytvorenie\ objektu\ Kamion.\r\n\r\n\ @param\ id\ ID\ vozidla\r\n\ @param\ znacka\ Zna\u010Dka\ vozidla\r\n\ @param\ model\ Model\ vozidla\r\n\ @param\ rokVyroby\ Rok\ v\u00FDroby\r\n\ @param\ pocetSedadiel\ Po\u010Det\ sedadiel\ v\ kab\u00EDne\r\n\ @param\ cena\ Cena\ pren\u00E1jmu\r\n\ @param\ dostupnost\ Dostupnos\u0165\ (true\ \=\ vo\u013En\u00E9,\ false\ \=\ obsaden\u00E9)\r\n\ @param\ typPrivesu\ Typ\ pr\u00EDvesu\r\n\ @param\ objemNadrze\ Objem\ palivovej\ n\u00E1dr\u017Ee\r\n\ @param\ mnozstvoPaliva\ Aktu\u00E1lne\ mno\u017Estvo\ paliva\ v\ n\u00E1dr\u017Ei\r\n
+comment10.params=
+comment10.target=int\ natankujNadrz()
+comment10.text=\r\n\ Natankuje\ n\u00E1dr\u017E\ na\ maximum.\r\n\r\n\ @return\ natankovan\u00E9\ litre\ ako\ int\r\n
+comment2.params=
+comment2.target=int\ getMaximalnyNakladVkg()
+comment2.text=\r\n\ @return\ maxim\u00E1lny\ n\u00E1klad\ v\ kg\ pod\u013Ea\ typu\ pr\u00EDvesu\r\n
+comment3.params=
+comment3.target=TypPaliva\ getTypPaliva()
+comment3.text=\r\n\ @return\ typ\ paliva\ (NAFTA)\r\n
+comment4.params=
+comment4.target=TypPrivesu\ getTypPrivesu()
+comment4.text=\r\n\ @return\ typ\ pr\u00EDvesu\r\n
+comment5.params=
+comment5.target=int\ getObjemNadrze()
+comment5.text=\r\n\ @return\ objem\ palivovej\ n\u00E1dr\u017Ee\ v\ litroch\r\n
+comment6.params=
+comment6.target=int\ getMnozstvoPaliva()
+comment6.text=\r\n\ @return\ aktu\u00E1lne\ mno\u017Estvo\ paliva\ v\ n\u00E1dr\u017Ei\r\n
+comment7.params=typPrivesu
+comment7.target=void\ setTypPrivesu(TypPrivesu)
+comment7.text=\r\n\ Nastav\u00ED\ typ\ pr\u00EDvesu\ a\ z\u00E1rove\u0148\ automaticky\ uprav\u00ED\ maxim\u00E1lny\ n\u00E1klad\ pod\u013Ea\ typu.\r\n\r\n\ @param\ typPrivesu\ nov\u00FD\ typ\ pr\u00EDvesu\r\n
+comment8.params=objemNadrze
+comment8.target=void\ setObjemNadrze(int)
+comment8.text=\r\n\ Nastav\u00ED\ objem\ palivovej\ n\u00E1dr\u017Ee.\r\n\r\n\ @param\ objemNadrze\ nov\u00FD\ objem\ n\u00E1dr\u017Ee\ v\ litroch\r\n
+comment9.params=mnozstvoPaliva
+comment9.target=void\ setMnozstvoPaliva(int)
+comment9.text=\r\n\ Nastav\u00ED\ aktu\u00E1lne\ mno\u017Estvo\ paliva\ (maxim\u00E1lne\ do\ objemu\ n\u00E1dr\u017Ee).\r\n\r\n\ @param\ mnozstvoPaliva\ nov\u00E9\ mno\u017Estvo\ paliva\r\n
+numComments=11

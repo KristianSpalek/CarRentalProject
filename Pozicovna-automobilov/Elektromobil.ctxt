@@ -1,0 +1,19 @@
+#BlueJ class context
+comment0.target=Elektromobil
+comment0.text=\r\n\ Trieda\ {@code\ Elektromobil}\ reprezentuje\ elektrick\u00E9\ osobn\u00E9\ vozidlo\ v\ po\u017Ei\u010Dovni.\r\n\ <p>\r\n\ Dedi\ z\ triedy\ {@link\ Automobil}\ a\ implementuje\ rozhranie\ {@link\ Elektricke},\r\n\ ktor\u00E9\ zabezpe\u010Duje\ podporu\ nab\u00EDjania\ bat\u00E9rie.\r\n\ </p>\r\n\r\n\ <p>\r\n\ Trieda\ je\ {@link\ Serializable},\ tak\u017Ee\ m\u00F4\u017Ee\ by\u0165\ ulo\u017Een\u00E1\ do\ s\u00FAboru\ spolu\r\n\ s\ ostatn\u00FDmi\ vozidlami\ v\ gar\u00E1\u017Ei.\r\n\ </p>\r\n
+comment1.params=id\ znacka\ model\ rokVyroby\ pocetSedadiel\ cena\ dostupnost\ vykonMotora\ aktualnaKapacitaBaterie
+comment1.target=Elektromobil(int,\ java.lang.String,\ java.lang.String,\ int,\ int,\ int,\ boolean,\ int,\ int)
+comment1.text=\r\n\ Kon\u0161truktor\ pre\ vytvorenie\ elektrick\u00E9ho\ vozidla.\r\n\r\n\ @param\ id\ ID\ vozidla\r\n\ @param\ znacka\ zna\u010Dka\ vozidla\r\n\ @param\ model\ model\ vozidla\r\n\ @param\ rokVyroby\ rok\ v\u00FDroby\r\n\ @param\ pocetSedadiel\ po\u010Det\ sedadiel\r\n\ @param\ cena\ cena\ pren\u00E1jmu\ za\ de\u0148\r\n\ @param\ dostupnost\ dostupnos\u0165\ vozidla\r\n\ @param\ vykonMotora\ v\u00FDkon\ motora\ v\ kW\r\n\ @param\ aktualnaKapacitaBaterie\ aktu\u00E1lny\ stav\ bat\u00E9rie\ v\ %\r\n
+comment2.params=
+comment2.target=int\ getAktualnaKapacitaBaterie()
+comment2.text=\r\n\ Vr\u00E1ti\ aktu\u00E1lnu\ kapacitu\ bat\u00E9rie.\r\n\r\n\ @return\ aktu\u00E1lna\ kapacita\ bat\u00E9rie\ v\ %\r\n
+comment3.params=
+comment3.target=int\ getMaximalnaKapacitaBaterie()
+comment3.text=\r\n\ Vr\u00E1ti\ maxim\u00E1lnu\ kapacitu\ bat\u00E9rie.\r\n\r\n\ @return\ maxim\u00E1lna\ kapacita\ bat\u00E9rie\ (100\ %)\r\n
+comment4.params=aktualnaKapacitaBaterie
+comment4.target=void\ setAktualnaKapacitaBaterie(int)
+comment4.text=\r\n\ Nastav\u00ED\ aktu\u00E1lnu\ kapacitu\ bat\u00E9rie.\r\n\ Hodnota\ je\ automaticky\ orezan\u00E1\ na\ rozsah\ 0\ \u2013\ 100.\r\n\r\n\ @param\ aktualnaKapacitaBaterie\ nov\u00E1\ kapacita\ v\ %\r\n
+comment5.params=
+comment5.target=void\ nabiBaterku()
+comment5.text=\r\n\ Implement\u00E1cia\ met\u00F3dy\ z\ rozhrania\ {@link\ Elektricke}.\r\n\ Nabije\ bat\u00E9riu\ vozidla\ na\ 100\ %.\r\n
+numComments=6

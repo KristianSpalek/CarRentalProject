@@ -1,0 +1,19 @@
+#BlueJ class context
+comment0.target=Bike
+comment0.text=\r\n\ Trieda\ Bike\ reprezentuje\ klasick\u00FD\ bicykel\ (neelektrick\u00FD).\r\n\ Dedi\u010Dstvo\:\ Bike\ je\ podtrieda\ Bicykel\ a\ implementuje\ Serializable.\r\n
+comment1.params=id\ znacka\ model\ rokVyroby\ cena\ dostupnost\ typBicykla\ pocetPrevodov\ odpruzenie
+comment1.target=Bike(int,\ java.lang.String,\ java.lang.String,\ int,\ int,\ boolean,\ TypBicykla,\ int,\ boolean)
+comment1.text=\r\n\ Kon\u0161truktor\ Bike.\r\n\r\n\ @param\ id\ ID\ bicykla\r\n\ @param\ znacka\ Zna\u010Dka\r\n\ @param\ model\ Model\r\n\ @param\ rokVyroby\ Rok\ v\u00FDroby\r\n\ @param\ cena\ Cena\ pren\u00E1jmu\r\n\ @param\ dostupnost\ Dostupnos\u0165\r\n\ @param\ typBicykla\ Typ\ bicykla\r\n\ @param\ pocetPrevodov\ Po\u010Det\ prevodov\r\n\ @param\ odpruzenie\ Odpru\u017Eenie\ (true/false)\r\n
+comment2.params=
+comment2.target=int\ getPocetPrevodov()
+comment2.text=Getter\ po\u010Dtu\ prevodov
+comment3.params=pocetPrevodov
+comment3.target=void\ setPocetPrevodov(int)
+comment3.text=Setter\ po\u010Dtu\ prevodov
+comment4.params=
+comment4.target=boolean\ isOdpruzenie()
+comment4.text=Getter\ odpru\u017Eenia
+comment5.params=odpruzenie
+comment5.target=void\ setOdpruzenie(boolean)
+comment5.text=Setter\ odpru\u017Eenia
+numComments=6

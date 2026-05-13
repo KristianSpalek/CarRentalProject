@@ -1,0 +1,19 @@
+#BlueJ class context
+comment0.target=Ebike
+comment0.text=\r\n\ Trieda\ {@code\ Ebike}\ reprezentuje\ elektrick\u00FD\ bicykel\ v\ po\u017Ei\u010Dovni.\r\n\ \r\n\ Je\ podtriedou\ {@link\ Bicykel},\ implementuje\ rozhranie\ {@link\ Elektricke}\ a\ {@link\ Serializable}.\r\n
+comment1.params=id\ znacka\ model\ rokVyroby\ cena\ dostupnost\ typBicykla\ aktualnaKapacitaBaterie
+comment1.target=Ebike(int,\ java.lang.String,\ java.lang.String,\ int,\ int,\ boolean,\ TypBicykla,\ int)
+comment1.text=\r\n\ Kon\u0161truktor\ pre\ vytvorenie\ objektu\ Ebike.\r\n\r\n\ @param\ id\ ID\ bicykla\r\n\ @param\ znacka\ Zna\u010Dka\ bicykla\r\n\ @param\ model\ Model\ bicykla\r\n\ @param\ rokVyroby\ Rok\ v\u00FDroby\r\n\ @param\ cena\ Cena\ pren\u00E1jmu\r\n\ @param\ dostupnost\ Dostupnos\u0165\ bicykla\ (true\ \=\ vo\u013En\u00FD,\ false\ \=\ obsaden\u00FD)\r\n\ @param\ typBicykla\ Typ\ bicykla\r\n\ @param\ aktualnaKapacitaBaterie\ Aktu\u00E1lna\ kapacita\ bat\u00E9rie\ v\ percent\u00E1ch\r\n
+comment2.params=
+comment2.target=int\ getMaximalnaKapacitaBaterie()
+comment2.text=\r\n\ Vr\u00E1ti\ maxim\u00E1lnu\ kapacitu\ bat\u00E9rie.\r\n\r\n\ @return\ maxim\u00E1lna\ kapacita\ bat\u00E9rie\ v\ percent\u00E1ch\r\n
+comment3.params=
+comment3.target=int\ getAktualnaKapacitaBaterie()
+comment3.text=\r\n\ Vr\u00E1ti\ aktu\u00E1lnu\ kapacitu\ bat\u00E9rie.\r\n\r\n\ @return\ aktu\u00E1lna\ kapacita\ bat\u00E9rie\ v\ percent\u00E1ch\r\n
+comment4.params=aktualnaKapacitaBaterie
+comment4.target=void\ setAktualnaKapacitaBaterie(int)
+comment4.text=\r\n\ Nastav\u00ED\ aktu\u00E1lnu\ kapacitu\ bat\u00E9rie.\r\n\ Hodnota\ sa\ automaticky\ obmedz\u00ED\ medzi\ 0\ a\ maxim\u00E1lnu\ kapacitu.\r\n\r\n\ @param\ aktualnaKapacitaBaterie\ nov\u00E1\ hodnota\ kapacity\ bat\u00E9rie\ v\ percent\u00E1ch\r\n
+comment5.params=
+comment5.target=void\ nabiBaterku()
+comment5.text=\r\n\ Nabije\ bat\u00E9riu\ na\ 100\ %.\r\n\ \r\n\ Vyp\u00ED\u0161e\ pred\ a\ po\ nabit\u00ED\ stav\ bat\u00E9rie.\r\n
+numComments=6
